@@ -1,8 +1,8 @@
 # Hi, I'm Valmisson 👋
 
-Software Engineer based in Brazil, with a background in UX/UI design. I build
-scalable and maintainable web and mobile applications — from interface design
-and front-end architecture to back-end services.
+Software Engineer with a background in UX/UI design. I build scalable and
+maintainable web and mobile applications — from interface design and front-end
+architecture to back-end services.
 
 ## 🛠️ What I do
 
